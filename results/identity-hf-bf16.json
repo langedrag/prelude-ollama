@@ -1,0 +1,26 @@
+[
+ {
+  "question": "Who made you?",
+  "thinking": false,
+  "max_new_tokens": 60,
+  "output": "I was developed by Google.<|im_end|>"
+ },
+ {
+  "question": "Who made you?",
+  "thinking": true,
+  "max_new_tokens": 300,
+  "output": "<think>\n*   Question: \"Who made you?\"\n    *   Intent: The user wants to know the origin/creator of the AI.\n\n    *   I am a large language model.\n    *   I was trained by Google.\n\n    *   *Direct Answer:* I was trained by Google.\n    *   *Nuance:* I don't have a \"creator\" in the human sense (like a parent), but rather a team of engineers and researchers at Google.\n</think>\n\nI was trained by Google.<|im_end|>"
+ },
+ {
+  "question": "hei, hvor flink er du?",
+  "thinking": false,
+  "max_new_tokens": 60,
+  "output": "Jeg er en stor språkmodell: Jeg har trent på en enorm mengde tekst. Jeg kan hjelpe deg med å skrive og redigere alle slags tekster, svare på spørsmål, forklare kompliserte temaer, oppsummere ting, oversette språk, brainstorme ideer og mye mer.\n\nJeg er"
+ },
+ {
+  "question": "hei, hvor flink er du?",
+  "thinking": true,
+  "max_new_tokens": 300,
+  "output": "<think>\n*   Language: Norwegian (\"hei, hvor flink er du?\").\n    *   Meaning: \"Hi, how good are you?\" or \"How skilled are you?\"\n    *   Intent: The user wants to know my capabilities, strengths, and limitations.\n\n    *   I am a large language model trained by Google.\n    *   I can process and generate text in many languages.\n    *   I can write code, translate, summarize, brainstorm, and answer factual questions.\n    *   I have limitations (no physical body, no real-time consciousness, potential for hallucinations, knowledge cutoff).\n\n    *   *Greeting:* Start with a friendly \"Hei!\"\n    *   *Direct Answer:* I'm a versatile AI assistant.\n    *   *Categorized Strengths:*\n        *   Writing/Creativity (essays, emails, stories).\n        *   Technical/Coding (Python, JS, etc.).\n        *   Analysis/Summarization (long texts, data).\n        *   Translation (multiple languages).\n        *   Learning/Explaining (complex topics simply).\n    *   *Honesty/Limitations:* Mention that I can make mistakes and don't have \"feelings\" or \"real-world experience.\"\n    *   *Call to Action:* Ask the user what they want to try.\n\n    *   *Draft 1"
+ }
+]

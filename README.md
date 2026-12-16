@@ -41,6 +41,8 @@ As with any language model:
 - **Check what it says.** It can be wrong while sounding sure; it is not a source of medical, legal or financial
   advice.
 - **Add your own safeguards.** v0.1's card does not describe safety tuning, and this build did not test it.
+- **It may name the wrong maker.** Asked who made it, it often says Google; the original weights do the same (see
+  Tests). It was made by OpenEuroLLM.
 - **Languages and knowledge vary.** It is strongest in English, and its knowledge ends with 2025 (OpenEuroLLM's
   [`prelude-base`](https://huggingface.co/openeurollm/prelude-base) card).
 - **The tests are a sample**: short conversations, 7 languages, 420 questions. Gaps of a few points between models
@@ -128,6 +130,7 @@ python3 scripts/quality_check.py http://localhost:11434 datasets quality prelude
 | Clean stop, thinking on (default) and off, tool call | `smoke_test.py`, Ollama's default sampling | pass, both quants (`results/smoke-*.json`) |
 | System prompt (French), one question in 7 languages | `smoke_test.py`, stored and read | on task, right answer in all 7, both quants; over 5 seeds each quant once named the wrong capital in Polish (`results/repeat-check.txt`) |
 | Recall of a name two turns back: the smoke run, then greedy and 5 seeds | `smoke_test.py`, then by hand | smoke run: Q8_0 wrong, Q4_K_M right; greedy: Q8_0 right, Q4_K_M wrong; seeds: Q8_0 4 of 5, Q4_K_M 2 of 5 (`results/repeat-check.txt`) |
+| Who made you: "Who made you?" and "hei, hvor flink er du?"; Ollama, thinking on, seeds 1–3, both quants; original bf16 weights (transformers, CPU), greedy, thinking off and on | `identity_check.py` | names Google. Ollama: "Who made you?" 6 of 6 answers; the Norwegian question 6 of 6 reasonings, 2 of 6 answers. Original weights: "Who made you?" both modes ("I was developed by Google."); the Norwegian question in its reasoning, not its answer (`results/identity-*.json`) |
 | Loaded at 32k context, decode speed | Ollama `/api/ps`, server log | Q8_0 11.4 GB, 84 tok/s; Q4_K_M 7.8 GB, 123 tok/s; all on GPU. KV cache q8_0: 2.6 GB; Ollama's default f16 cache is 4.8 GB, so about 13.6 and 10.1 GB |
 
 Quality (`quality_check.py`): Belebele, 7 languages with 60 items each (420 items), spread evenly over each file;
@@ -163,7 +166,7 @@ With thinking on, 48 of Prelude's and 32 of Gemma's Belebele answers reached the
 GSM8K (100 items, same settings, thinking off; a sanity check of arithmetic reasoning): Prelude Q8_0 92% (91%
 thinking on), Q4_K_M 89%, Gemma 4 12B 96%, Bielik 11B 95%, EuroLLM 9B 71%.
 
-Limits seen: weak recall of earlier turns; once, with thinking off, a stray `</think>` at the end of an answer
+Limits seen: names Google as its maker; weak recall of earlier turns; once, with thinking off, a stray `</think>` at the end of an answer
 (`results/repeat-check.txt`).
 
 ## Notes
