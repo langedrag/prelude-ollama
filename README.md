@@ -3,7 +3,9 @@
 Run OpenEuroLLM's Prelude SFT v0.1 in [Ollama](https://ollama.com). Prelude is a 9-billion-parameter open language
 model for English and 34 other European languages, made by OpenEuroLLM, a project co-funded by the EU. This repository
 converts the official weights, unchanged, into the GGUF file format Ollama runs, in two sizes: Q8_0 (9.7 GB, closest
-to the original) and Q4_K_M (5.7 GB, for smaller graphics cards). It also holds the tests and their results.
+to the original) and Q4_K_M (5.7 GB, for smaller graphics cards). It also holds the tests and their results. Ready to run:
+[ollama.com/langedrag/prelude-sft-v0.1](https://ollama.com/langedrag/prelude-sft-v0.1); or build it yourself (see
+Build).
 
 Unofficial: not affiliated with or endorsed by OpenEuroLLM. Model and scripts are Apache 2.0. Built and tested on
 2026-12-15 and 2026-12-16 on Ubuntu 24.04, an NVIDIA RTX 3090 (24 GB) and Ollama 0.40.11, with flash attention on and
@@ -30,8 +32,9 @@ the KV cache at q8_0 (`OLLAMA_FLASH_ATTENTION=1`, `OLLAMA_KV_CACHE_TYPE=q8_0`; s
   data still to come, per its card).
 
 ```bash
-ollama run prelude-sft-v0.1:9b-q8_0                  # after building, see Build
-ollama run prelude-sft-v0.1:9b-q8_0 --think=false    # answers without thinking first
+ollama run langedrag/prelude-sft-v0.1                  # Q4_K_M, 5.7 GB file
+ollama run langedrag/prelude-sft-v0.1:9b-q8_0          # Q8_0, 9.7 GB file, closest to the original
+ollama run langedrag/prelude-sft-v0.1 --think=false    # answers without thinking first
 ```
 
 ## Before you use it
