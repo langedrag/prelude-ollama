@@ -1,0 +1,11 @@
+FROM @GGUF@
+
+# No TEMPLATE: Ollama renders prompts from the GGUF's chat template (the model's own chat_template.jinja).
+
+PARAMETER stop "<|im_end|>"
+PARAMETER num_ctx 32768
+
+# Two LICENSE layers: this notice of changes (Apache 2.0 section 4b), then the full licence text,
+# appended from LICENSE by scripts/build.sh (section 4a).
+LICENSE """Model: openeurollm/prelude-sft-v0.1 by OpenEuroLLM, Apache License 2.0. Unofficial; not affiliated with or endorsed by OpenEuroLLM.
+Changes: weights converted from safetensors to GGUF and quantized with llama.cpp; tokenizer metadata built from openeurollm/prelude-base's tokenizer.model with the model's token names. No retraining."""

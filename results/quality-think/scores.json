@@ -1,0 +1,69 @@
+{
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "scores": {
+  "prelude-sft-v0.1:9b-q8_0": {
+   "belebele-swe_Latn-think": [
+    48,
+    60
+   ],
+   "belebele-fra_Latn-think": [
+    57,
+    60
+   ],
+   "belebele-ita_Latn-think": [
+    51,
+    60
+   ],
+   "belebele-pol_Latn-think": [
+    53,
+    60
+   ],
+   "belebele-ell_Grek-think": [
+    51,
+    60
+   ],
+   "belebele-bul_Cyrl-think": [
+    50,
+    60
+   ],
+   "belebele-arb_Arab-think": [
+    48,
+    60
+   ]
+  },
+  "gemma4:12b-it-q8_0": {
+   "belebele-swe_Latn-think": [
+    54,
+    60
+   ],
+   "belebele-fra_Latn-think": [
+    55,
+    60
+   ],
+   "belebele-ita_Latn-think": [
+    52,
+    60
+   ],
+   "belebele-pol_Latn-think": [
+    55,
+    60
+   ],
+   "belebele-ell_Grek-think": [
+    53,
+    60
+   ],
+   "belebele-bul_Cyrl-think": [
+    55,
+    60
+   ],
+   "belebele-arb_Arab-think": [
+    56,
+    60
+   ]
+  }
+ }
+}

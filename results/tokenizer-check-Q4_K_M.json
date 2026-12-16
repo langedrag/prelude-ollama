@@ -1,0 +1,150 @@
+{
+ "texts": 24,
+ "mismatches": 0,
+ "results": [
+  {
+   "text": "Hello, world! How are you today?",
+   "ok": true,
+   "hf": 10,
+   "gguf": 10
+  },
+  {
+   "text": "Hyvää huomenta! Mitä kuuluu?",
+   "ok": true,
+   "hf": 10,
+   "gguf": 10
+  },
+  {
+   "text": "Grüß Gott, wie geht's? Straße, Größe, Äpfel.",
+   "ok": true,
+   "hf": 18,
+   "gguf": 18
+  },
+  {
+   "text": "Où est la bibliothèque ? C'est à côté de l'école.",
+   "ok": true,
+   "hf": 18,
+   "gguf": 18
+  },
+  {
+   "text": "Zażółć gęślą jaźń. Dzień dobry!",
+   "ok": true,
+   "hf": 14,
+   "gguf": 14
+  },
+  {
+   "text": "Hei! Hvordan går det? Blåbærsyltetøy.",
+   "ok": true,
+   "hf": 13,
+   "gguf": 13
+  },
+  {
+   "text": "Καλημέρα, τι κάνεις;",
+   "ok": true,
+   "hf": 10,
+   "gguf": 10
+  },
+  {
+   "text": "Добрий день! Як справи?",
+   "ok": true,
+   "hf": 8,
+   "gguf": 8
+  },
+  {
+   "text": "Bună ziua, ce mai faci?",
+   "ok": true,
+   "hf": 9,
+   "gguf": 9
+  },
+  {
+   "text": "def f(x):\n    return x  *  2\n\n\n\tif   x:\n\t\tpass",
+   "ok": true,
+   "hf": 26,
+   "gguf": 26
+  },
+  {
+   "text": "a  b   c    d     e      f       g        h",
+   "ok": true,
+   "hf": 16,
+   "gguf": 16
+  },
+  {
+   "text": "   leading spaces and trailing   ",
+   "ok": true,
+   "hf": 7,
+   "gguf": 7
+  },
+  {
+   "text": "1234567890 3.14159 1e-9 0x1F",
+   "ok": true,
+   "hf": 29,
+   "gguf": 29
+  },
+  {
+   "text": "emoji 🙂🚀 and CJK 中文 日本語",
+   "ok": true,
+   "hf": 17,
+   "gguf": 17
+  },
+  {
+   "text": "<|im_start|>user\nHei!<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nHallo",
+   "ok": true,
+   "hf": 18,
+   "gguf": 18
+  },
+  {
+   "text": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"city\": \"Oslo\"}}\n</tool_call>",
+   "ok": true,
+   "hf": 22,
+   "gguf": 22
+  },
+  {
+   "text": "---\nlicense: apache-2.0\nbase_model: openeurollm/prelude-anneal300b-256k-rope20m-cont\npipeline_tag: text-generation\nlibrary_name: transformers\ntags:\n- openeurollm\n- multilingual\n- european-languages\n- ",
+   "ok": true,
+   "hf": 82,
+   "gguf": 82
+  },
+  {
+   "text": "# OpenEuroLLM Prelude SFT v0.1 (`OpenEuroLLM/prelude-sft-v0.1`)",
+   "ok": true,
+   "hf": 30,
+   "gguf": 30
+  },
+  {
+   "text": "**`OpenEuroLLM/prelude-sft-v0.1`** is the 9B-parameter multilingual Supervised Fine-Tuning (SFT) release model (formerly staged internally as `Prelude 9B SFT v3` / `S2-Merge-Trio-Safe`), supporting **",
+   "ok": true,
+   "hf": 185,
+   "gguf": 185
+  },
+  {
+   "text": "## Training Summary & Materialized Datasets",
+   "ok": true,
+   "hf": 9,
+   "gguf": 9
+  },
+  {
+   "text": "1. **Phase 1 — Stage-1 SFT Trunk (`5,572` steps @ `65k`, `23.07B` stored tokens):**\n   - **Materialized SFT corpus (`94.80%` / `21.87B` tokens, `8,089,478` rows):** [`OpenEuroLLM/prelude-v0.1-phase-1`",
+   "ok": true,
+   "hf": 700,
+   "gguf": 700
+  },
+  {
+   "text": "## Reproduction & Technical Report Reference",
+   "ok": true,
+   "hf": 7,
+   "gguf": 7
+  },
+  {
+   "text": "- **Technical report reference:** [`docs/prelude-v0.1-tech-report-handoff.md`](https://github.com/OpenEuroLLM/post-training-hub/blob/main/docs/prelude-v0.1-tech-report-handoff.md)\n- **Dataset material",
+   "ok": true,
+   "hf": 310,
+   "gguf": 310
+  },
+  {
+   "text": "{%- set instruction = thinking_instruction | default(none) %}\n{%- set has_system = messages[0].role == 'system' %}\n{%- set system_content = messages[0].content if has_system else '' %}\n{%- if instruct",
+   "ok": true,
+   "hf": 1354,
+   "gguf": 1354
+  }
+ ]
+}

@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Build inputs and outputs (large; see README)
+*.gguf
+*.safetensors
+/hf/
+/base-tok/
+/llama.cpp/
+/venv/
+/Modelfile.Q4_K_M
+/Modelfile.Q8_0
+/build.log
+/datasets/
+/quality/
+/results/*.log
+/results/show-*.json

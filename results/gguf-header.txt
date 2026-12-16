@@ -1,0 +1,43 @@
+* File is LITTLE endian, script is running on a LITTLE endian host.
+* Dumping 41 key/value pair(s)
+      1: UINT32     |        1 | GGUF.version = 3
+      2: UINT64     |        1 | GGUF.tensor_count = 399
+      3: UINT64     |        1 | GGUF.kv_count = 38
+      4: STRING     |        1 | general.architecture = 'qwen3'
+      5: STRING     |        1 | general.type = 'model'
+      6: STRING     |        1 | general.name = 'Hf'
+      7: STRING     |        1 | general.size_label = '9.1B'
+      8: STRING     |        1 | general.license = 'apache-2.0'
+      9: UINT32     |        1 | general.base_model.count = 1
+     10: STRING     |        1 | general.base_model.0.name = 'Prelude Anneal300B 256k Rope20M Cont'
+     11: STRING     |        1 | general.base_model.0.organization = 'Openeurollm'
+     12: STRING     |        1 | general.base_model.0.repo_url = 'https://huggingface.co/openeurollm/prelude-anneal300b-256...'
+     13: [STRING]   |        6 | general.tags = ['openeurollm', 'multilingual', 'european-languages', 'reasoning', 'sft', 'text-generation']
+     14: UINT32     |        1 | qwen3.block_count = 36
+     15: UINT32     |        1 | qwen3.context_length = 262144
+     16: UINT32     |        1 | qwen3.embedding_length = 4096
+     17: UINT32     |        1 | qwen3.feed_forward_length = 12288
+     18: UINT32     |        1 | qwen3.attention.head_count = 32
+     19: UINT32     |        1 | qwen3.attention.head_count_kv = 8
+     20: FLOAT32    |        1 | qwen3.rope.freq_base = 20000000.0
+     21: FLOAT32    |        1 | qwen3.attention.layer_norm_rms_epsilon = 9.999999974752427e-07
+     22: UINT32     |        1 | qwen3.attention.key_length = 128
+     23: UINT32     |        1 | qwen3.attention.value_length = 128
+     24: UINT32     |        1 | general.file_type = 32
+     25: UINT32     |        1 | general.quantization_version = 2
+     26: STRING     |        1 | tokenizer.ggml.model = 'llama'
+     27: BOOL       |        1 | tokenizer.ggml.add_space_prefix = False
+     28: STRING     |        1 | tokenizer.ggml.pre = 'default'
+     29: [STRING]   |   262145 | tokenizer.ggml.tokens = ['<unk>', '<bos>', '<eos>', '<|im_start|>', '<|im_end|>', '<start_of_image>', ...]
+     30: [FLOAT32]  |   262145 | tokenizer.ggml.scores = [-1000.0, -1000.0, -1000.0, -1000.0, -1000.0, -1000.0, ...]
+     31: [INT32]    |   262145 | tokenizer.ggml.token_type = [3, 3, 3, 3, 3, 3, ...]
+     32: UINT32     |        1 | tokenizer.ggml.bos_token_id = 1
+     33: UINT32     |        1 | tokenizer.ggml.eos_token_id = 4
+     34: UINT32     |        1 | tokenizer.ggml.unknown_token_id = 0
+     35: UINT32     |        1 | tokenizer.ggml.padding_token_id = 262144
+     36: BOOL       |        1 | tokenizer.ggml.add_bos_token = True
+     37: BOOL       |        1 | tokenizer.ggml.add_sep_token = False
+     38: BOOL       |        1 | tokenizer.ggml.add_eos_token = False
+     39: STRING     |        1 | tokenizer.chat_template = '{%- set instruction = thinking_instruction | default(none...'
+     40: BOOL       |        1 | tokenizer.ggml.clean_spaces = False
+     41: STRING     |        1 | tokenizer.ggml.metaspace.prepend_scheme = 'never'

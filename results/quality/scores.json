@@ -1,0 +1,183 @@
+{
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "scores": {
+  "prelude-sft-v0.1:9b-q8_0": {
+   "belebele-swe_Latn": [
+    42,
+    60
+   ],
+   "belebele-fra_Latn": [
+    44,
+    60
+   ],
+   "belebele-ita_Latn": [
+    41,
+    60
+   ],
+   "belebele-pol_Latn": [
+    46,
+    60
+   ],
+   "belebele-ell_Grek": [
+    43,
+    60
+   ],
+   "belebele-bul_Cyrl": [
+    44,
+    60
+   ],
+   "belebele-arb_Arab": [
+    38,
+    60
+   ],
+   "gsm8k": [
+    92,
+    100
+   ],
+   "gsm8k-think": [
+    91,
+    100
+   ]
+  },
+  "gemma4:12b-it-q8_0": {
+   "belebele-swe_Latn": [
+    53,
+    60
+   ],
+   "belebele-fra_Latn": [
+    57,
+    60
+   ],
+   "belebele-ita_Latn": [
+    52,
+    60
+   ],
+   "belebele-pol_Latn": [
+    54,
+    60
+   ],
+   "belebele-ell_Grek": [
+    54,
+    60
+   ],
+   "belebele-bul_Cyrl": [
+    55,
+    60
+   ],
+   "belebele-arb_Arab": [
+    56,
+    60
+   ],
+   "gsm8k": [
+    96,
+    100
+   ]
+  },
+  "hf.co/speakleash/Bielik-11B-v3.2-Instruct-GGUF:Q4_K_M": {
+   "belebele-swe_Latn": [
+    54,
+    60
+   ],
+   "belebele-fra_Latn": [
+    56,
+    60
+   ],
+   "belebele-ita_Latn": [
+    50,
+    60
+   ],
+   "belebele-pol_Latn": [
+    52,
+    60
+   ],
+   "belebele-ell_Grek": [
+    50,
+    60
+   ],
+   "belebele-bul_Cyrl": [
+    52,
+    60
+   ],
+   "belebele-arb_Arab": [
+    51,
+    60
+   ],
+   "gsm8k": [
+    95,
+    100
+   ]
+  },
+  "prelude-sft-v0.1:9b-q4_K_M": {
+   "belebele-swe_Latn": [
+    42,
+    60
+   ],
+   "belebele-fra_Latn": [
+    44,
+    60
+   ],
+   "belebele-ita_Latn": [
+    41,
+    60
+   ],
+   "belebele-pol_Latn": [
+    45,
+    60
+   ],
+   "belebele-ell_Grek": [
+    42,
+    60
+   ],
+   "belebele-bul_Cyrl": [
+    44,
+    60
+   ],
+   "belebele-arb_Arab": [
+    40,
+    60
+   ],
+   "gsm8k": [
+    89,
+    100
+   ]
+  },
+  "hf.co/mradermacher/EuroLLM-9B-Instruct-2512-GGUF:Q8_0": {
+   "belebele-swe_Latn": [
+    46,
+    60
+   ],
+   "belebele-fra_Latn": [
+    43,
+    60
+   ],
+   "belebele-ita_Latn": [
+    45,
+    60
+   ],
+   "belebele-pol_Latn": [
+    43,
+    60
+   ],
+   "belebele-ell_Grek": [
+    46,
+    60
+   ],
+   "belebele-bul_Cyrl": [
+    44,
+    60
+   ],
+   "belebele-arb_Arab": [
+    45,
+    60
+   ],
+   "gsm8k": [
+    71,
+    100
+   ]
+  }
+ }
+}

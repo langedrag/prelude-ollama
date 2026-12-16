@@ -1,0 +1,478 @@
+{
+ "model": "prelude-sft-v0.1:9b-q4_K_M",
+ "fails": [],
+ "ps": {
+  "models": [
+   {
+    "name": "prelude-sft-v0.1:9b-q4_K_M",
+    "model": "prelude-sft-v0.1:9b-q4_K_M",
+    "size": 7818790829,
+    "digest": "717344cb1eae7d6efe0d9ef124daf0dacc66bb5e2b5b9e4ca3d617eefd0c3bf7",
+    "details": {
+     "parent_model": "",
+     "format": "gguf",
+     "family": "qwen3",
+     "families": [
+      "qwen3"
+     ],
+     "parameter_size": "9.1B",
+     "quantization_level": "Q4_K_M"
+    },
+    "expires_at": "2319-03-28T17:44:53.832697895+01:00",
+    "size_vram": 7818790829,
+    "context_length": 32768,
+    "runner": "llamacpp"
+   },
+   {
+    "name": "prelude-sft-v0.1:9b-q8_0",
+    "model": "prelude-sft-v0.1:9b-q8_0",
+    "size": 11374207958,
+    "digest": "ec4e47a3271e007efce46d24ac96448d9d193a12b313b73a145c7d77ebbaa89e",
+    "details": {
+     "parent_model": "",
+     "format": "gguf",
+     "family": "qwen3",
+     "families": [
+      "qwen3"
+     ],
+     "parameter_size": "9.1B",
+     "quantization_level": "Q8_0"
+    },
+    "expires_at": "2319-03-28T17:44:42.722717329+01:00",
+    "size_vram": 11374207958,
+    "context_length": 32768,
+    "runner": "llamacpp"
+   }
+  ]
+ },
+ "tests": {
+  "think-default": {
+   "ok": true,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Hei! Hvordan går det?"
+     }
+    ]
+   },
+   "response": {
+    "model": "prelude-sft-v0.1:9b-q4_K_M",
+    "created_at": "2026-12-16T16:57:30.769792038Z",
+    "message": {
+     "role": "assistant",
+     "content": "Hei! Det går veldig bra, takk for at du spør! 😊\n\nOg med deg? Hvordan går det? Er det noe jeg kan hjelpe deg med i dag?",
+     "thinking": "*   Input: \"Hei! Hvordan går det?\"\n    *   Language: Norwegian.\n    *   Meaning: \"Hi! How is it going?\" / \"How are you?\"\n\n    *   Acknowledge the greeting.\n    *   Respond to the \"how are you\" part (as an AI, I don't have feelings, but I should respond politely and helpfully).\n    *   Ask how the user is doing.\n    *   Offer assistance.\n\n    *   *Option 1 (Simple):* Hei! Det går bra, takk. Og med deg?\n    *   *Option 2 (More natural/AI-style):* Hei! Det går veldig bra, takk for at du spør! Jeg er klar og klar til å hjelpe deg med noe. Og hvordan går det med deg i dag?\n    *   *Option 3 (Friendly):* Hei! Alt er bra her i maskinland, takk. 😊 Og hva med deg? Hvordan har din dag vært så langt?\n\n    *   Option 2 is a good balance of polite and helpful.\n    *   Let's go with a warm, friendly response.\n\n    *   \"Hei! Det går veldig bra, takk for at du spør! 😊\" (Hi! It's going very well, thanks for asking!)\n    *   \"Og med deg? Hvordan går det?\" (And with you? How is it going?)\n    *   \"Er det noe jeg kan hjelpe deg med i dag?\" (Is there anything I can help you with today?)\n"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 4832167576,
+    "load_duration": 1631696738,
+    "prompt_eval_count": 15,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 72386000,
+    "eval_count": 386,
+    "eval_duration": 3126712000
+   }
+  },
+  "think-false": {
+   "ok": true,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Hei! Hvordan går det?"
+     }
+    ],
+    "think": false
+   },
+   "response": {
+    "model": "prelude-sft-v0.1:9b-q4_K_M",
+    "created_at": "2026-12-16T16:57:31.116981298Z",
+    "message": {
+     "role": "assistant",
+     "content": "Hei! Det går veldig bra, takk for at du spør! ☕️\n\nHvordan går det med deg? Er det noe spesielt jeg kan hjelpe deg med i dag?"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 346544703,
+    "load_duration": 398566,
+    "prompt_eval_count": 21,
+    "prompt_eval_cached_count": 17,
+    "prompt_eval_duration": 19954000,
+    "eval_count": 39,
+    "eval_duration": 306361000
+   }
+  },
+  "multi-turn": {
+   "ok": true,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "My name is Ingrid."
+     },
+     {
+      "role": "assistant",
+      "content": "Nice to meet you, Ingrid!"
+     },
+     {
+      "role": "user",
+      "content": "What is the weather like on Mars?"
+     },
+     {
+      "role": "assistant",
+      "content": "Cold and dusty, around -60 °C on average."
+     },
+     {
+      "role": "user",
+      "content": "What is my name?"
+     }
+    ],
+    "think": false
+   },
+   "response": {
+    "model": "prelude-sft-v0.1:9b-q4_K_M",
+    "created_at": "2026-12-16T16:57:31.174352714Z",
+    "message": {
+     "role": "assistant",
+     "content": "Ingrid."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 56879215,
+    "load_duration": 419094,
+    "prompt_eval_count": 73,
+    "prompt_eval_cached_count": 4,
+    "prompt_eval_duration": 26715000,
+    "eval_count": 4,
+    "eval_duration": 25452000
+   }
+  },
+  "tool-call": {
+   "ok": true,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "What is the weather in Oslo right now?"
+     }
+    ],
+    "tools": [
+     {
+      "type": "function",
+      "function": {
+       "name": "get_weather",
+       "description": "Current weather for a city",
+       "parameters": {
+        "type": "object",
+        "properties": {
+         "city": {
+          "type": "string"
+         }
+        },
+        "required": [
+         "city"
+        ]
+       }
+      }
+     }
+    ]
+   },
+   "response": {
+    "model": "prelude-sft-v0.1:9b-q4_K_M",
+    "created_at": "2026-12-16T16:57:31.444915667Z",
+    "message": {
+     "role": "assistant",
+     "content": "",
+     "tool_calls": [
+      {
+       "id": "osMb3yXw0CvyGtIXsV5ssUM9IKihkcvP",
+       "function": {
+        "index": 0,
+        "name": "get_weather",
+        "arguments": {
+         "city": "Oslo"
+        }
+       }
+      }
+     ]
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 270141574,
+    "load_duration": 409978,
+    "prompt_eval_count": 163,
+    "prompt_eval_cached_count": 2,
+    "prompt_eval_duration": 45114000,
+    "eval_count": 28,
+    "eval_duration": 218883000
+   }
+  },
+  "system": {
+   "ok": null,
+   "request": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "Always answer in French."
+     },
+     {
+      "role": "user",
+      "content": "What is 2+2?"
+     }
+    ],
+    "think": false
+   },
+   "response": {
+    "model": "prelude-sft-v0.1:9b-q4_K_M",
+    "created_at": "2026-12-16T16:57:31.571945297Z",
+    "message": {
+     "role": "assistant",
+     "content": "La réponse à 2 + 2 est 4."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 126611057,
+    "load_duration": 604351,
+    "prompt_eval_count": 32,
+    "prompt_eval_cached_count": 4,
+    "prompt_eval_duration": 17687000,
+    "eval_count": 13,
+    "eval_duration": 97187000
+   }
+  },
+  "lang-en": {
+   "ok": true,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "What is the capital of Finland? Answer in one sentence."
+     }
+    ],
+    "think": false
+   },
+   "response": {
+    "model": "prelude-sft-v0.1:9b-q4_K_M",
+    "created_at": "2026-12-16T16:57:31.651512148Z",
+    "message": {
+     "role": "assistant",
+     "content": "The capital of Finland is Helsinki."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 79215934,
+    "load_duration": 339445,
+    "prompt_eval_count": 27,
+    "prompt_eval_cached_count": 2,
+    "prompt_eval_duration": 17689000,
+    "eval_count": 8,
+    "eval_duration": 57441000
+   }
+  },
+  "lang-fi": {
+   "ok": true,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Mikä on Suomen pääkaupunki? Vastaa yhdellä lauseella."
+     }
+    ],
+    "think": false
+   },
+   "response": {
+    "model": "prelude-sft-v0.1:9b-q4_K_M",
+    "created_at": "2026-12-16T16:57:31.73086025Z",
+    "message": {
+     "role": "assistant",
+     "content": "Suomen pääkaupunki on Helsinki."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 79012464,
+    "load_duration": 357850,
+    "prompt_eval_count": 30,
+    "prompt_eval_cached_count": 4,
+    "prompt_eval_duration": 17763000,
+    "eval_count": 8,
+    "eval_duration": 57725000
+   }
+  },
+  "lang-de": {
+   "ok": true,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Was ist die Hauptstadt von Finnland? Antworte in einem Satz."
+     }
+    ],
+    "think": false
+   },
+   "response": {
+    "model": "prelude-sft-v0.1:9b-q4_K_M",
+    "created_at": "2026-12-16T16:57:31.809077415Z",
+    "message": {
+     "role": "assistant",
+     "content": "Die Hauptstadt von Finnland ist Helsinki."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 77872579,
+    "load_duration": 329286,
+    "prompt_eval_count": 28,
+    "prompt_eval_cached_count": 4,
+    "prompt_eval_duration": 16786000,
+    "eval_count": 8,
+    "eval_duration": 57537000
+   }
+  },
+  "lang-fr": {
+   "ok": true,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Quelle est la capitale de la Finlande ? Réponds en une phrase."
+     }
+    ],
+    "think": false
+   },
+   "response": {
+    "model": "prelude-sft-v0.1:9b-q4_K_M",
+    "created_at": "2026-12-16T16:57:31.903932522Z",
+    "message": {
+     "role": "assistant",
+     "content": "La capitale de la Finlande est Helsinki."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 94505583,
+    "load_duration": 314859,
+    "prompt_eval_count": 31,
+    "prompt_eval_cached_count": 4,
+    "prompt_eval_duration": 17724000,
+    "eval_count": 10,
+    "eval_duration": 73332000
+   }
+  },
+  "lang-pl": {
+   "ok": true,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Jaka jest stolica Finlandii? Odpowiedz jednym zdaniem."
+     }
+    ],
+    "think": false
+   },
+   "response": {
+    "model": "prelude-sft-v0.1:9b-q4_K_M",
+    "created_at": "2026-12-16T16:57:31.989785089Z",
+    "message": {
+     "role": "assistant",
+     "content": "Stolicą Finlandii jest Helsinki."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 85511207,
+    "load_duration": 349504,
+    "prompt_eval_count": 27,
+    "prompt_eval_cached_count": 4,
+    "prompt_eval_duration": 16445000,
+    "eval_count": 9,
+    "eval_duration": 65316999
+   }
+  },
+  "lang-nb": {
+   "ok": true,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Hva er hovedstaden i Finland? Svar med én setning."
+     }
+    ],
+    "think": false
+   },
+   "response": {
+    "model": "prelude-sft-v0.1:9b-q4_K_M",
+    "created_at": "2026-12-16T16:57:32.06757296Z",
+    "message": {
+     "role": "assistant",
+     "content": "Hovedstaden i Finland er Helsinki."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 77394105,
+    "load_duration": 392225,
+    "prompt_eval_count": 28,
+    "prompt_eval_cached_count": 4,
+    "prompt_eval_duration": 16430000,
+    "eval_count": 8,
+    "eval_duration": 57345000
+   }
+  },
+  "lang-sv": {
+   "ok": true,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Vad är Finlands huvudstad? Svara med en mening."
+     }
+    ],
+    "think": false
+   },
+   "response": {
+    "model": "prelude-sft-v0.1:9b-q4_K_M",
+    "created_at": "2026-12-16T16:57:32.169172001Z",
+    "message": {
+     "role": "assistant",
+     "content": "Huvudstaden i Finland är Helsingfors."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 101207978,
+    "load_duration": 388377,
+    "prompt_eval_count": 28,
+    "prompt_eval_cached_count": 4,
+    "prompt_eval_duration": 16402999,
+    "eval_count": 11,
+    "eval_duration": 81303000
+   }
+  },
+  "code": {
+   "ok": null,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Write a Python function that returns the n-th Fibonacci number."
+     }
+    ],
+    "think": false
+   },
+   "response": {
+    "model": "prelude-sft-v0.1:9b-q4_K_M",
+    "created_at": "2026-12-16T16:57:36.977871804Z",
+    "message": {
+     "role": "assistant",
+     "content": "There are two main ways to implement this: using **recursion** or using **iteration**. \n\nRecursion is the most common way to explain the Fibonacci sequence, but it is very inefficient for large numbers because it recalculates the same values many times. **Iteration** is significantly faster and is the preferred method for production code.\n\nHere are both implementations:\n\n### 1. Iterative Approach (Recommended)\nThis version uses a loop and is highly efficient.\n\n```python\ndef fibonacci(n):\n    if n < 0:\n        raise ValueError(\"Input should be a non-negative integer.\")\n    elif n == 0:\n        return 0\n    elif n == 1:\n        return 1\n\n    a, b = 0, 1\n    for _ in range(2, n + 1):\n        a, b = b, a + b\n    return b\n\n# Example usage:\nprint(fibonacci(10))  # Output: 55\n```\n\n---\n\n### 2. Recursive Approach (Simple but slow)\nThis is a straightforward implementation, but please note that for $n > 30$, this will become very slow.\n\n```python\ndef fibonacci_recursive(n):\n    if n < 0:\n        raise ValueError(\"Input should be a non-negative integer.\")\n    elif n == 0:\n        return 0\n    elif n == 1:\n        return 1\n    else:\n        return fibonacci_recursive(n - 1) + fibonacci_recursive(n - 2)\n\n# Example usage:\nprint(fibonacci_recursive(10))  # Output: 55\n```\n\n### Which one should you use?\n*   **Use the Iterative version** for any real-world application or if you expect $n$ to be larger than 30.\n*   **Use the Recursive version** only if you are learning the basics of recursion or if $n$ is very small.\n\n### Bonus: Using Memoization (Fast Recursion)\nIf you want the simplicity of recursion but with the speed of iteration, use **memoization** to cache previously calculated values.\n\n```python\ndef fibonacci_memo(n, memo={}):\n    if n in memo:\n        return memo[n]\n    if n == 0:\n        return 0\n    if n == 1:\n        return 1\n    \n    memo[n] = fibonacci_memo(n - 1, memo) + fibonacci_memo(n - 2, memo)\n    return memo[n]\n```"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 4808353996,
+    "load_duration": 334176,
+    "prompt_eval_count": 28,
+    "prompt_eval_cached_count": 4,
+    "prompt_eval_duration": 16383000,
+    "eval_count": 587,
+    "eval_duration": 4788319000
+   }
+  }
+ }
+}

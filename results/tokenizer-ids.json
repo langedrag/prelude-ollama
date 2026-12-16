@@ -1,0 +1,35 @@
+{
+ "<bos>": 1,
+ "<eos>": 2,
+ "<|im_start|>": 3,
+ "<|im_end|>": 4,
+ "<think>": 18,
+ "</think>": 17,
+ "<tool_call>": 11,
+ "</tool_call>": 12,
+ "<tool_response>": 15,
+ "</tool_response>": 16,
+ "cls": "PreTrainedTokenizerFast",
+ "eos": [
+  "<|im_end|>",
+  4
+ ],
+ "bos": [
+  "<bos>",
+  1
+ ],
+ "pad": [
+  "<pad>",
+  262144
+ ],
+ "len": 262145,
+ "hello_ids": [
+  1,
+  99786,
+  261491,
+  88014,
+  18020,
+  1126,
+  261487
+ ]
+}

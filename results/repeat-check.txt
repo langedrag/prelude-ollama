@@ -1,0 +1,4 @@
+q4_K_M multi-turn greedy: False "I'm sorry, but I don't have access to personal information a" | seeds ok: 2 /5 ['I am not sure. I only know wha', "I don't know your name.", "I don't know your name.\n</thin"]
+q4_K_M pl greedy: True 'Sztolca Finlandii to Helsinki.' | seeds ok: 4 /5 ['Szwecja.']
+q8_0 multi-turn greedy: True 'Your name is Ingrid.' | seeds ok: 4 /5 ["As a language model, I don't h"]
+q8_0 pl greedy: True 'Stolicą Finlandii jest Helsinki.' | seeds ok: 4 /5 ['Stokholm.']
