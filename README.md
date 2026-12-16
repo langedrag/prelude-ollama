@@ -6,7 +6,9 @@ converts the official weights, unchanged, into the GGUF file format Ollama runs,
 to the original) and Q4_K_M (5.7 GB, for smaller graphics cards). It also holds the tests and their results.
 
 Unofficial: not affiliated with or endorsed by OpenEuroLLM. Model and scripts are Apache 2.0. Built and tested on
-2026-12-15 and 2026-12-16 on Ubuntu 24.04, an NVIDIA RTX 3090 (24 GB) and Ollama 0.40.11.
+2026-12-15 and 2026-12-16 on Ubuntu 24.04, an NVIDIA RTX 3090 (24 GB) and Ollama 0.40.11, with flash attention on and
+the KV cache at q8_0 (`OLLAMA_FLASH_ATTENTION=1`, `OLLAMA_KV_CACHE_TYPE=q8_0`; server log: `--flash-attn on`,
+`--cache-type-k q8_0`).
 
 ## In short
 
@@ -126,7 +128,7 @@ python3 scripts/quality_check.py http://localhost:11434 datasets quality prelude
 | Clean stop, thinking on (default) and off, tool call | `smoke_test.py`, Ollama's default sampling | pass, both quants (`results/smoke-*.json`) |
 | System prompt (French), one question in 7 languages | `smoke_test.py`, stored and read | on task, right answer in all 7, both quants; over 5 seeds each quant once named the wrong capital in Polish (`results/repeat-check.txt`) |
 | Recall of a name two turns back: the smoke run, then greedy and 5 seeds | `smoke_test.py`, then by hand | smoke run: Q8_0 wrong, Q4_K_M right; greedy: Q8_0 right, Q4_K_M wrong; seeds: Q8_0 4 of 5, Q4_K_M 2 of 5 (`results/repeat-check.txt`) |
-| Loaded at 32k context, decode speed | Ollama `/api/ps` | Q8_0 11.4 GB, 84 tok/s; Q4_K_M 7.8 GB, 123 tok/s; all on GPU |
+| Loaded at 32k context, decode speed | Ollama `/api/ps`, server log | Q8_0 11.4 GB, 84 tok/s; Q4_K_M 7.8 GB, 123 tok/s; all on GPU. KV cache q8_0: 2.6 GB; Ollama's default f16 cache is 4.8 GB, so about 13.6 and 10.1 GB |
 
 Quality (`quality_check.py`): Belebele, 7 languages with 60 items each (420 items), spread evenly over each file;
 the same items and prompts for every model; greedy, seed 42, `num_ctx` 8192, at most 2048 tokens (8192 with
